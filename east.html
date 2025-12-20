@@ -15,7 +15,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 
     <style>
-        /* ================= GLOBAL ================= */
+
+        /*  GLOBAL */
         body {
             font-family: 'Poppins', sans-serif;
             background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
@@ -159,7 +160,7 @@
             border-radius: 8px;
         }
 
-        /* ================= TITLE ================= */
+        /* TITLE */
         .page-title {
             text-align: center;
             color: #fff;
@@ -181,7 +182,7 @@
             }
         }
 
-        /* ================= GLASS CARD ================= */
+        /* GLASS CARD */
         .glass-card {
             background: rgba(255, 255, 255, 0.92);
             border-radius: 30px;
@@ -209,7 +210,7 @@
             }
         }
 
-        /* ================= CAROUSEL ================= */
+        /* CAROUSEL */
         .carousel img {
             height: 380px;
             object-fit: cover;
@@ -221,14 +222,14 @@
             transform: scale(1.05);
         }
 
-        /* ================= DESCRIPTION ================= */
+        /* DESCRIPTION */
         .desc {
             font-size: 1.05rem;
             line-height: 1.8;
             color: #444;
         }
 
-        /* ================= RATING ================= */
+        /* RATING */
         .rating {
             font-size: 22px;
             color: #f4c430;
@@ -240,7 +241,7 @@
             margin-left: 10px;
         }
 
-        /* ================= COMMENTS ================= */
+        /* COMMENTS */
         .comment {
             display: flex;
             gap: 15px;
@@ -367,6 +368,7 @@
             font-family: 'Montserrat', sans-serif;
         }
 
+        /* map */
         iframe {
             width: 100%;
             height: 100%;
@@ -377,6 +379,7 @@
 </head>
 
 <body>
+    <!-- Main Container -->
     <div class="container-fluid">
 
         <!-- NAVBAR -->
@@ -480,7 +483,7 @@
                 </div>
 
                 <div class="comment">
-                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=200">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTefdAYZ6uy2rn4ODl9zSL1KwCAhiEPo9Xm-g&s">
                     <div>
                         <h6>Sarah Mitchell <small>• 1 day ago</small></h6>
                         <p>
@@ -540,7 +543,7 @@
 
                 <!-- Comment -->
                 <div class="comment">
-                    <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?w=200">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlsoA7QiLp7VYSh5-7Js63Q9POgEUs6b9WXw&s">
                     <div>
                         <h6>James Wilson <small>• 2 days ago</small></h6>
                         <p>
@@ -550,7 +553,7 @@
                 </div>
 
                 <div class="comment">
-                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=200">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVPWwMLETSXCmzefiH09QuGXnHQiz7jBGZVQ&s">
                     <div>
                         <h6>Emily Carter <small>• 4 days ago</small></h6>
                         <p>
@@ -611,7 +614,7 @@
 
                 <!-- Comment -->
                 <div class="comment">
-                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=200">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRwdXeQpDt8MSvcR33ylLBuUj-Q79LqvS4xw&s">
                     <div>
                         <h6>Michael Brown <small>• 18 hours ago</small></h6>
                         <p>
@@ -621,7 +624,7 @@
                 </div>
 
                 <div class="comment">
-                    <img src="https://images.unsplash.com/photo-1470240731273-7821a6eeb6bd?w=200">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTR54lxn37dmnalWRV0JPjmOsgp8kDMiL_Xg&s">
                     <div>
                         <h6>Olivia Green <small>• 1 week ago</small></h6>
                         <p>
@@ -682,7 +685,7 @@
 
                 <!-- Comment -->
                 <div class="comment">
-                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=200&2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvvNk0oYkN21vJTpR3HPkSVMAxPEqJnDCY_g&s">
                     <div>
                         <h6>David Anderson <small>• 1 days ago</small></h6>
                         <p>
@@ -692,7 +695,7 @@
                 </div>
 
                 <div class="comment">
-                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=200&3">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVfBmlSZeGSFobuDG-Hud8BMWQc8YBAjpNIA&s">
                     <div>
                         <h6>Sophia Lee <small>• 5 days ago</small></h6>
                         <p>
@@ -820,7 +823,7 @@
                         <div class="input-group mb-3">
                             <input type="email" class="form-control" id="subscribe" placeholder="Your email"
                                 aria-label="Recipient's email">
-                            <button class="btn" onclick="savesubscribe()">Subscribe</button>
+                            <button class="btn"  id="subscribeBtn">Subscribe</button>
                         </div>
                     </div>
 
@@ -834,6 +837,7 @@
             </footer>
         </div>
 
+        <!-- map -->
         <div class="row py-3 ">
             <h1 class="text-center py-2 text-primary">Our Location</h1>
 
@@ -847,20 +851,43 @@
 
     </div>
 
+    <!-- bootstrap CDN -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <script>
-        function savesubscribe() {
-                let subscribe = document.getElementById("subscribe").value;
+    
+    <!-- SweetAlert CDN -->
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-                Swal.fire({
-                    title: "Thanks!",
-                    text: "For Subscribe",
-                    icon: "success",
-                    confirmButtonText: "OK"
+    <!-- jQuery CDN -->
+        <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+
+        <script>
+            $(document).ready(function () {
+                $('#subscribeBtn').click(function () {
+                    var email = $('#subscribe').val().trim();
+                    var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+                    if (email === '') {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'Oops...',
+                            text: 'Please enter your email!'
+                        });
+                    } else if (!emailPattern.test(email)) {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'Invalid Email',
+                            text: 'Please enter a valid email address!'
+                        });
+                    } else {
+                        Swal.fire({
+                            icon: 'success',
+                            title: 'Subscribed!',
+                            text: 'Thank you for subscribing.'
+                        });
+                        $('#subscribe').val(''); // clear input
+                    }
                 });
-            }
-    </script>
+            });
+        </script>
 </body>
-
 </html>

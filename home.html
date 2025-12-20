@@ -594,9 +594,10 @@
                 <input id="name" class="form-control mb-3" placeholder="Your Name">
                 <input id="email" class="form-control mb-3" placeholder="Your Email">
                 <textarea id="message" class="form-control mb-3" rows="4" placeholder="Your Feedback"></textarea>
-                <button class="btn btn-primary w-100" onclick="saveFeedback()">Submit</button>
+                <button class="btn btn-primary w-100" id="feedbackBtn">Submit</button>
             </div>
         </div>
+
 
         <!-- Footer -->
         <div class="row">
@@ -667,34 +668,64 @@
         </div>
 
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- jQuery CDN -->
+        <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+        <!-- SweetAlert CDN -->
         <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
 
         <!-- Script -->
         <script>
-            function saveFeedback() {
-                let name = document.getElementById("name").value;
-                let email = document.getElementById("email").value;
-                let massage = document.getElementById("message").value;
 
-                Swal.fire({
-                    title: "Thank You!",
-                    text: "Your feedback has been submitted.",
-                    icon: "success",
-                    confirmButtonText: "OK"
+            $(document).ready(function () {
+                $('#feedbackBtn').click(function () {
+                    var name = $('#name').val().trim();
+                    var email = $('#email').val().trim();
+                    var message = $('#message').val().trim();
+                    var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+                    // Validation
+                    if (name === '') {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'Oops...',
+                            text: 'Please enter your name!'
+                        });
+                        $('#name').focus();
+                    } else if (email === '') {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'Oops...',
+                            text: 'Please enter your email!'
+                        });
+                        $('#email').focus();
+                    } else if (!emailPattern.test(email)) {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'Invalid Email',
+                            text: 'Please enter a valid email address!'
+                        });
+                        $('#email').focus();
+                    } else if (message === '') {
+                        Swal.fire({
+                            icon: 'error',
+                            title: 'Oops...',
+                            text: 'Please enter your feedback!'
+                        });
+                        $('#message').focus();
+                    } else {
+                        Swal.fire({
+                            icon: 'success',
+                            title: 'Thank you!',
+                            text: 'Your feedback has been submitted.'
+                        });
+                        // Clear all fields
+                        $('#name').val('');
+                        $('#email').val('');
+                        $('#message').val('');
+                    }
                 });
-            }
-
-            function savesubscribe() {
-                let subscribe = document.getElementById("subscribe").value;
-
-                Swal.fire({
-                    title: "Thank You!",
-                    text: "For Subscribe",
-                    icon: "success",
-                    confirmButtonText: "OK"
-                });
-            }
+            });
         </script>
 
 </body>
